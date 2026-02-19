@@ -1,6 +1,6 @@
 # Bitcoin VAR Determinants
 
-Replication code for Chapter 3 of *[PhD Thesis Title -- Placeholder]*.
+Replication code for Chapter 3 of *Bitcoin in the Macroeconomic Landscape: Price Determinants, Regime Dynamics, and Volatility Modelling*.
 
 ## Background
 
@@ -107,4 +107,4 @@ python download_data.py
 
 ## Thesis Reference
 
-Chapter 3: *[Chapter Title -- Placeholder]*
+Chapter 3: *Determinants of Bitcoin Price Formation: A VAR Analysis of Market Dynamics and Policy Influences*
